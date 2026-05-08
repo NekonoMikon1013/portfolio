@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="プロフィール">
+    <title>プロフィール</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="a">
+        <h1>yamamotoのプロフィール</h1>
+    </div>
+    <div class="b">
+        <h2>yamamotoの遍歴</h2>
+        <p>私は香椎工業高校に通っていましたが、持病の悪化により2年次で中退し、治療に専念しました。体調が落ち着いた18歳の頃、飲食店で約1年半アルバイトとして働きました。
+            しかし、持病の原因が家庭環境にあったこともあり、社会経験が十分に積めないまま実家を離れ、派遣社員として工場勤務を1年間経験しました。
+            半導体不足の影響で派遣の仕事がなくなり実家へ戻りましたが、家庭環境の問題から精神的に不安定になり、幼少期に離れていた父を頼り生活保護を受けることになりました。
+            生活を一度リセットする形になりましたが、中学生の頃から興味のあった「プログラミングの仕事をしたい」という気持ちを思い出し、通信制高校で高卒認定を取得しました。
+            現在は、小竹高等技術専門校のプログラム設計科で学び、エンジニアとしての基礎を身につけています。
+        </p>
+    </div>
+    <div class="c">
+        <h2>yamamotoの制作物</h2>
+        <h3>ぬこです。(クリックゲーム×簡易ローグライク)</h3>
+
+        <div class="game-section">
+            <div class="game-text">
+                <h3>ゲーム概要</h3>
+                <p>このゲームは、クリッカーゲームとローグライク要素を組み合わせたシンプルなアクションゲームです。
+                    赤い梅小僧をクリックして倒し、中央にいる黒饅頭に触れるとダメージを受けるという分かりやすいルールになっています。</p>
+                <p>梅小僧を倒すと経験値を獲得でき、レベルアップするごとにステータスが上昇し、さらに「頭・腕・足」のいずれかのパーツを1つ入手できます。
+                    各部位は1つだけ装備でき、選んだパーツはレベルアップのたびに強化されていきます。どのパーツを選ぶかで戦い方が変わり、長く生き残ることが目的のゲームです。</p>
+                <p>また、クリッカーゲームをベースにしているため、クリック回数が通貨のような役割を持ち、ステータス強化やオートクリックの解放・強化なども行えます。
+                    「クリック × 成長 × 耐久」を組み合わせた、シンプルながら中毒性のあるゲーム性を目指して制作しました。</p>
+                <p>本作は<strong>C言語で制作</strong>しており、ゲームロジック・当たり判定・レベルアップ処理などをすべて自作しています。
+                    さらに、ゲーム内で使用しているイラストは200枚以上すべて自作で制作しており、キャラクターやパーツのデザインを含め、世界観全体を自分自身で構築しています。</p>
+            </div>
+
+            <div class="game-video-card">
+                <video class="game-video" controls>
+                    <source src="images/maingame_2026-05-07_102222.mp4" type="video/mp4">
+                </video>
+                <a href="nuko_game.zip" download class="download-btn">ゲームをダウンロード</a>
+            </div>
+
+        </div>
+        <h3>2Dアクション制作中</h3>
+
+        <div class="action-section">
+            <div class="action-text">
+                <p>
+                    この2Dアクションゲームは現在企画段階で、Unity 6 を使用してプロトタイプを制作しています。
+                    操作性やアニメーション、当たり判定の調整を行いながら、どのようなゲーム体験にするか方向性を固めている段階です。
+                </p>
+            </div>
+
+            <div class="small-card">
+                <div class="small-card-title">2Dアクション制作中</div>
+                <video class="small-video" muted loop playsinline>
+                    <source src="images/subgame_2026-05-07_121116.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const card = document.querySelector(".small-card");
+            const video = document.querySelector(".small-video");
+
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        video.play();
+                        card.classList.add("visible");
+                    } else {
+                        video.pause();
+                        card.classList.remove("visible");
+                    }
+                });
+            });
+
+            observer.observe(card);
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,180 @@
+@charset "UTF-8";
+
+@media (max-width: 768px) {
+    .game-section {
+        flex-direction: column;
+    }
+}
+
+body {
+    background: #f2f2f2;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    padding: 18px 0;
+    background: #000;
+    color: #fff;
+    border-radius: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    text-transform: uppercase;
+    /* ← h1 も大文字に */
+}
+
+
+
+
+h2 {
+    text-align: center;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 2px dotted #000;
+    padding-bottom: 5px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin: 20px 0 15px;
+    padding-left: 10px;
+    border-left: 4px solid #000;
+    text-align: left;
+}
+
+
+
+.b,
+.c {
+    background: #fafafa;
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 10px;
+    border: 1px solid #000;
+}
+
+/* b は左寄せ、c は中央寄せ */
+.b {
+    text-align: left;
+}
+
+.c {
+    text-align: center;
+}
+
+.c p {
+    text-align: left;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+/* 横並びレイアウト */
+.game-section {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    margin: 30px 0;
+}
+
+/* 左側のテキスト */
+.game-text {
+    flex: 1;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.game-text p {
+    line-height: 1.8;
+}
+
+/* 右側の動画カード */
+.game-video-card {
+    max-width: 520px;
+    padding: 12px;
+    background: #fff;
+    border: 2px solid #000;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* 動画本体 */
+.game-video {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+
+
+.download-btn {
+    display: block;
+    width: fit-content;
+    margin: 15px auto 0;
+    padding: 12px 20px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.download-btn:hover {
+    background: #333;
+}
+
+/* カード全体（右寄せ＋影＋角丸） */
+.small-card {
+    width: 220px;
+    /* small-video + padding に合わせた幅 */
+    margin-left: auto;
+    /* 右寄せ */
+    margin-bottom: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+    /* タイトルの角丸を綺麗にする */
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease, transform 0.4s ease;
+}
+
+/* フェードイン時 */
+.small-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* タイトル部分 */
+.small-card-title {
+    background: #000;
+    color: #fff;
+    padding: 6px 10px;
+    font-size: 0.9rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* 動画本体（カード内に収める） */
+.small-video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.action-section {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.action-text {
+    flex: 1;
+    line-height: 1.8;
+}
